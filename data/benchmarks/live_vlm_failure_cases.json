@@ -1,0 +1,926 @@
+[
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l1-low-8c1491cc",
+    "seed": "heldout-v1-schematics-L1-low-r0-p0",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l1-high-e2933cbc",
+    "seed": "heldout-v1-schematics-L1-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": false,
+      "counterfactual": true,
+      "style_invariant": false
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l2-low-10eac9be",
+    "seed": "heldout-v1-schematics-L2-low-r0-p0",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "low",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": false,
+      "counterfactual": true,
+      "style_invariant": false
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l2-high-c8ef2ac0",
+    "seed": "heldout-v1-schematics-L2-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l3-low-e3be8864",
+    "seed": "heldout-v1-schematics-L3-low-r0-p0",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l3-high-f7d15807",
+    "seed": "heldout-v1-schematics-L3-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "CORE_PERCEPTION_FAIL",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "schematics-l4-high-6cf4aeee",
+    "seed": "heldout-v1-schematics-L4-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": false,
+      "counterfactual": true,
+      "style_invariant": false
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": false,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "CORE_PERCEPTION_FAIL",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "geometry-l2-high-df7779bf",
+    "seed": "heldout-v1-geometry-L2-high-r1-p0",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "high",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 1,
+      "counterfactual": 2,
+      "style_invariant": 1
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "geometry-l3-low-112c2a19",
+    "seed": "heldout-v1-geometry-L3-low-r0-p0",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "low",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 1,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 1,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "geometry-l3-high-aeb1bbc3",
+    "seed": "heldout-v1-geometry-L3-high-r1-p0",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 4,
+      "counterfactual": 3,
+      "style_invariant": 4
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "CORE_PERCEPTION_FAIL",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "geometry-l4-low-b997c354",
+    "seed": "heldout-v1-geometry-L4-low-r0-p0",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 1,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "geometry-l4-high-779dedd3",
+    "seed": "heldout-v1-geometry-L4-high-r1-p0",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "high",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 3,
+      "counterfactual": 2,
+      "style_invariant": 3
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "CORE_PERCEPTION_FAIL",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "charts-l2-low-9578819b",
+    "seed": "heldout-v1-charts-L2-low-r0-p0",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "low",
+    "question": "Using the LEFT Y-axis (Revenue in USD Millions), at how many quarters (Q1 to Q6) is Series Alpha strictly higher than Series Beta? Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 4,
+      "counterfactual": 3,
+      "style_invariant": 4
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 3,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "charts-l3-low-52b68b95",
+    "seed": "heldout-v1-charts-L3-low-r0-p0",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "question": "Using the LEFT Y-axis (Revenue in USD Millions), at how many quarters (Q1 to Q6) is Series Alpha strictly higher than Series Beta? Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 3,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.5-flash-lite",
+    "triad_id": "charts-l4-low-53864827",
+    "seed": "heldout-v1-charts-L4-low-r0-p0",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "low",
+    "question": "Using the LEFT Y-axis (Revenue in USD Millions), at how many quarters (Q1 to Q6) is Series Alpha strictly higher than Series Beta? Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 3,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 4,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "CORE_PERCEPTION_FAIL",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "schematics-l2-low-10eac9be",
+    "seed": "heldout-v1-schematics-L2-low-r0-p0",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "low",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": false,
+      "counterfactual": true,
+      "style_invariant": false
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "STYLE_FRAGILITY",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "schematics-l2-high-c8ef2ac0",
+    "seed": "heldout-v1-schematics-L2-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "schematics-l3-high-f7d15807",
+    "seed": "heldout-v1-schematics-L3-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "schematics-l4-low-3a28fb6c",
+    "seed": "heldout-v1-schematics-L4-low-r0-p0",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "low",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": true,
+      "counterfactual": false,
+      "style_invariant": true
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "schematics-l4-high-6cf4aeee",
+    "seed": "heldout-v1-schematics-L4-high-r1-p0",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "question": "In this circuit schematic, is Terminal Alpha electrically connected to Terminal Omega via solid wires and filled solder junctions (insulated curved bridge hops do NOT connect crossing wires)? Answer true or false.",
+    "ground_truth": {
+      "anchor": false,
+      "counterfactual": true,
+      "style_invariant": false
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": true,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": true,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": false,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "geometry-l2-high-df7779bf",
+    "seed": "heldout-v1-geometry-L2-high-r1-p0",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "high",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 1,
+      "counterfactual": 2,
+      "style_invariant": 1
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "geometry-l3-low-112c2a19",
+    "seed": "heldout-v1-geometry-L3-low-r0-p0",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "low",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 1,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "CORE_PERCEPTION_FAIL",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "geometry-l3-high-aeb1bbc3",
+    "seed": "heldout-v1-geometry-L3-high-r1-p0",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 4,
+      "counterfactual": 3,
+      "style_invariant": 4
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 4,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 3,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "STYLE_FRAGILITY",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "geometry-l4-low-b997c354",
+    "seed": "heldout-v1-geometry-L4-low-r0-p0",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 1,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "geometry-l4-high-779dedd3",
+    "seed": "heldout-v1-geometry-L4-high-r1-p0",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "high",
+    "question": "Count how many solid non-dashed Reference Segments intersect the highlighted Target Segment (ignore faint dashed gray decoy shapes). Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 3,
+      "counterfactual": 2,
+      "style_invariant": 3
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 3,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "ASYMMETRIC_FLIP",
+    "same_answer_sticky": true
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "charts-l1-low-db18a889",
+    "seed": "heldout-v1-charts-L1-low-r0-p0",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "question": "Using the LEFT Y-axis (Revenue in USD Millions), at how many quarters (Q1 to Q6) is Series Alpha strictly higher than Series Beta? Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 1,
+      "counterfactual": 2,
+      "style_invariant": 1
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 1,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "STYLE_FRAGILITY",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "charts-l2-low-9578819b",
+    "seed": "heldout-v1-charts-L2-low-r0-p0",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "low",
+    "question": "Using the LEFT Y-axis (Revenue in USD Millions), at how many quarters (Q1 to Q6) is Series Alpha strictly higher than Series Beta? Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 4,
+      "counterfactual": 3,
+      "style_invariant": 4
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 4,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 3,
+        "correct": true,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 3,
+        "correct": false,
+        "error": null
+      }
+    },
+    "outcome_bucket": "STYLE_FRAGILITY",
+    "same_answer_sticky": false
+  },
+  {
+    "model_id": "gemini-3.1-flash-lite",
+    "triad_id": "charts-l4-low-53864827",
+    "seed": "heldout-v1-charts-L4-low-r0-p0",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "low",
+    "question": "Using the LEFT Y-axis (Revenue in USD Millions), at how many quarters (Q1 to Q6) is Series Alpha strictly higher than Series Beta? Answer with an exact integer.",
+    "ground_truth": {
+      "anchor": 2,
+      "counterfactual": 3,
+      "style_invariant": 2
+    },
+    "predictions": {
+      "anchor": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      },
+      "counterfactual": {
+        "parsed_answer": 2,
+        "correct": false,
+        "error": null
+      },
+      "style_invariant": {
+        "parsed_answer": 2,
+        "correct": true,
+        "error": null
+      }
+    },
+    "outcome_bucket": "VISUAL_INSENSITIVITY",
+    "same_answer_sticky": true
+  }
+]

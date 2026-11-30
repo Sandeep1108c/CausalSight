@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CausalSight — Visual Task Factory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: "#FAF9F6",
+            rail: "#F4F2EC",
+            ink: "#18181B",
+            muted: "#57534E",
+            stoneborder: "#E7E5E4",
+            terracotta: "#D97757",
+            terracottaDark: "#B95A3B",
+            emeraldInk: "#15803D",
+            emeraldBg: "#F0FDF4",
+            crimsonInk: "#B91C1C",
+            crimsonBg: "#FEF2F2",
+          },
+          fontFamily: {
+            serif: ["Newsreader", "Georgia", "serif"],
+            sans: ["Inter", "system-ui", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { background-color: #FAF9F6; color: #18181B; }
+    .card-paper {
+      background: #FFFFFF;
+      border: 1px solid #E7E5E4;
+      box-shadow: 0 1px 3px rgba(24, 24, 27, 0.03), 0 1px 2px rgba(24, 24, 27, 0.02);
+    }
+    .pill-btn { white-space: nowrap; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col md:flex-row">
+  <!-- Slim Editorial Sidebar -->
+  <aside class="w-full md:w-60 md:fixed md:inset-y-0 md:left-0 bg-rail border-b md:border-b-0 md:border-r border-stoneborder flex flex-col justify-between z-30">
+    <div>
+      <div class="px-5 py-5 border-b border-stoneborder/80">
+        <div class="flex items-center gap-2.5">
+          <div class="w-6 h-6 rounded bg-terracotta flex items-center justify-center text-white font-serif text-sm font-semibold">C</div>
+          <span class="font-serif text-xl tracking-tight text-ink">CausalSight</span>
+        </div>
+        <p class="font-mono text-[11px] uppercase tracking-wider text-muted mt-1 pl-8">Visual Task Factory</p>
+      </div>
+
+      <nav class="p-3 flex md:flex-col gap-1 overflow-x-auto" aria-label="Workspace navigation">
+        <button data-tab="studio" class="nav-link pill-btn flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium text-ink bg-white border border-stoneborder shadow-sm text-left">
+          <span class="font-mono text-xs text-terracotta">01</span>
+          <span>Task Studio</span>
+        </button>
+        <button data-tab="arena" class="nav-link pill-btn flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm text-muted hover:text-ink hover:bg-white/60 transition-colors text-left">
+          <span class="font-mono text-xs">02</span>
+          <span>Diagnostic Arena</span>
+        </button>
+        <button data-tab="curves" class="nav-link pill-btn flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm text-muted hover:text-ink hover:bg-white/60 transition-colors text-left">
+          <span class="font-mono text-xs">03</span>
+          <span>Failure Curves</span>
+        </button>
+        <button data-tab="audit" class="nav-link pill-btn flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm text-muted hover:text-ink hover:bg-white/60 transition-colors text-left">
+          <span class="font-mono text-xs">04</span>
+          <span>Blind Audit</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="hidden md:flex flex-col gap-3 p-4 border-t border-stoneborder/80 text-xs">
+      <div class="flex items-center gap-2 text-muted font-mono text-[11px]">
+        <span class="w-2 h-2 rounded-full bg-emeraldInk"></span>
+        <span>Zero-Key Deterministic</span>
+      </div>
+      <div class="flex items-center justify-between pt-1">
+        <button id="btn-export-zip" type="button" class="pill-btn font-mono text-xs font-medium text-terracotta hover:text-terracottaDark underline-offset-2 hover:underline">
+          Export ZIP + JSONL
+        </button>
+        <span id="sidebar-suite-badge" class="font-mono text-[11px] text-muted">SHA-256</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Canvas -->
+  <div class="flex-1 md:pl-60 flex flex-col min-w-0">
+    <!-- Top Editorial Utility Bar -->
+    <header class="min-h-14 py-2 bg-paper/90 backdrop-blur border-b border-stoneborder px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 sticky top-0 z-20">
+      <div class="flex flex-wrap items-center gap-2 min-w-0">
+        <span id="hdr-status-pill" class="pill-btn font-mono text-xs px-2.5 py-1 rounded bg-white border border-stoneborder text-ink">
+          eval_suite_v1 · 72 Triads
+        </span>
+        <span id="hdr-seed-label" class="hidden sm:inline font-mono text-xs text-muted truncate">
+          Seed: seed-4021
+        </span>
+      </div>
+      <div class="flex items-center gap-3 text-xs">
+        <span id="hdr-latency" class="font-mono text-muted">Latency: —</span>
+        <span class="hidden sm:inline-block pill-btn font-mono text-[11px] px-2.5 py-1 rounded-full bg-emeraldBg border border-emerald-200 text-emeraldInk">
+          Challenge 02 · Visual
+        </span>
+      </div>
+    </header>
+
+    <main class="w-full max-w-6xl mx-auto px-4 sm:px-8 py-6 sm:py-8 flex-1">
+      <!-- TAB 01: TASK STUDIO -->
+      <section id="tab-studio" class="tab-pane active space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-1">
+              Programmatic Scene-Graph Compiler · Challenge 02
+            </p>
+            <h1 class="font-serif text-3xl sm:text-4xl text-ink tracking-tight font-normal">
+              Causal Task Factory
+            </h1>
+            <p class="text-sm text-muted mt-1.5 max-w-2xl">
+              Synthesizes balanced 3-image Causal Triads with dual independent solvers, emitted SVG DOM parse-back, 512px effective-margin checks, and orthogonal PNG raster verification.
+            </p>
+          </div>
+          <div id="studio-health-pill" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl sm:rounded-full card-paper font-mono text-xs text-muted">
+            Loading engine status…
+          </div>
+        </div>
+
+        <!-- Perplexity-style Composer Card -->
+        <div class="card-paper rounded-xl p-5 space-y-4">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div class="w-full sm:w-auto">
+              <label class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-1.5">Task Family</label>
+              <div class="flex flex-wrap sm:inline-flex p-0.5 rounded-lg bg-rail border border-stoneborder gap-0.5" id="family-selector">
+                <button type="button" data-family="schematics" class="fam-btn pill-btn px-3 py-1.5 rounded-md text-xs font-medium bg-ink text-white">Topological Schematics</button>
+                <button type="button" data-family="geometry" class="fam-btn pill-btn px-3 py-1.5 rounded-md text-xs text-muted hover:text-ink">Geometric Intersections</button>
+                <button type="button" data-family="charts" class="fam-btn pill-btn px-3 py-1.5 rounded-md text-xs text-muted hover:text-ink">Dual-Axis Charts</button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-end gap-4">
+              <div>
+                <label class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-1.5">Depth (L1–L4)</label>
+                <div class="inline-flex p-0.5 rounded-lg bg-rail border border-stoneborder" id="diff-selector">
+                  <button type="button" data-diff="L1" class="diff-btn pill-btn px-2.5 py-1 rounded font-mono text-xs text-muted hover:text-ink">L1</button>
+                  <button type="button" data-diff="L2" class="diff-btn pill-btn px-2.5 py-1 rounded font-mono text-xs font-medium bg-ink text-white">L2</button>
+                  <button type="button" data-diff="L3" class="diff-btn pill-btn px-2.5 py-1 rounded font-mono text-xs text-muted hover:text-ink">L3</button>
+                  <button type="button" data-diff="L4" class="diff-btn pill-btn px-2.5 py-1 rounded font-mono text-xs text-muted hover:text-ink">L4</button>
+                </div>
+              </div>
+
+              <div>
+                <label class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-1.5">Clutter</label>
+                <div class="inline-flex p-0.5 rounded-lg bg-rail border border-stoneborder" id="clutter-selector">
+                  <button type="button" data-clutter="low" class="clutter-btn pill-btn px-2.5 py-1 rounded text-xs text-muted hover:text-ink">Low</button>
+                  <button type="button" data-clutter="high" class="clutter-btn pill-btn px-2.5 py-1 rounded text-xs font-medium bg-ink text-white">High</button>
+                </div>
+              </div>
+
+              <div>
+                <label for="seed-input" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-1.5">Seed</label>
+                <div class="flex items-center rounded-lg bg-rail border border-stoneborder px-2.5 py-1">
+                  <span class="font-mono text-xs text-muted mr-1">#</span>
+                  <input id="seed-input" type="text" value="seed-4021" class="w-28 bg-transparent font-mono text-xs text-ink focus:outline-none" />
+                  <button id="btn-reseed" type="button" title="Random seed" class="ml-1 font-mono text-xs text-muted hover:text-terracotta">↻</button>
+                </div>
+              </div>
+
+              <button id="btn-generate" type="button" class="pill-btn px-4 py-2 rounded-lg bg-terracotta hover:bg-terracottaDark text-white text-xs font-medium transition-colors shadow-sm">
+                Generate Triad
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prompt & 4-Layer Verification Card -->
+        <div class="card-paper rounded-xl p-5 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-muted font-medium">
+              Stateless Single-Image Query (Shared Across Triad)
+            </span>
+            <span id="triad-id-badge" class="font-mono text-xs text-muted">—</span>
+          </div>
+          <div class="p-3.5 rounded-lg bg-paper border border-stoneborder/80">
+            <p id="triad-question" class="text-sm sm:text-base text-ink font-medium leading-relaxed">
+              Generating initial triad…
+            </p>
+            <p id="triad-intervention" class="text-xs text-muted mt-1.5 font-mono"></p>
+          </div>
+
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pt-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="pill-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-rail border border-stoneborder font-mono text-xs">
+                <span class="text-muted">Anchor:</span>
+                <strong id="gt-anchor" class="text-emeraldInk">—</strong>
+              </span>
+              <span class="pill-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-rail border border-stoneborder font-mono text-xs">
+                <span class="text-muted">Counterfactual:</span>
+                <strong id="gt-cf" class="text-crimsonInk">—</strong>
+              </span>
+              <span class="pill-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-rail border border-stoneborder font-mono text-xs">
+                <span class="text-muted">Style Twin:</span>
+                <strong id="gt-inv" class="text-emeraldInk">—</strong>
+              </span>
+            </div>
+
+            <div id="gate-badges" class="flex flex-wrap items-center gap-2"></div>
+          </div>
+
+          <details class="pt-1 border-t border-stoneborder/70">
+            <summary class="cursor-pointer font-mono text-xs text-muted hover:text-ink py-1 select-none">
+              Inspect Dual-Solver Proof, SVG DOM Parse-Back &amp; Orthogonal Raster Diagnostics
+            </summary>
+            <pre id="verification-json" class="mt-2 p-3 rounded-lg bg-paper border border-stoneborder font-mono text-[11px] text-ink overflow-x-auto leading-relaxed"></pre>
+          </details>
+        </div>
+
+        <!-- 3-Column Causal Triad Gallery -->
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-serif text-xl text-ink">Causal Triad Render Inspection (1024×1024 Vector → PNG)</h2>
+            <div class="flex items-center gap-3">
+              <label class="inline-flex items-center gap-1.5 text-xs font-mono text-muted cursor-pointer">
+                <input id="toggle-roi" type="checkbox" class="accent-terracotta" />
+                <span>Show ROI Intervention Box</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Card 1 -->
+            <article class="card-paper rounded-xl p-4 flex flex-col gap-3">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Card 1</span>
+                  <h3 class="font-serif text-lg text-ink">1. Anchor (I)</h3>
+                </div>
+                <span id="card-badge-anchor" class="pill-btn px-2 py-0.5 rounded font-mono text-xs font-semibold bg-emeraldBg text-emeraldInk border border-emerald-200">—</span>
+              </div>
+              <p id="card-sub-anchor" class="text-xs text-muted">Base SceneIR composition</p>
+              <div class="relative aspect-square rounded-lg bg-paper border border-stoneborder overflow-hidden">
+                <img id="img-anchor" alt="Anchor triad image" class="w-full h-full object-contain" />
+                <div id="roi-box-anchor" class="hidden absolute border-2 border-dashed border-terracotta bg-terracotta/10 pointer-events-none"></div>
+              </div>
+              <div id="card-foot-anchor" class="font-mono text-[11px] text-muted flex justify-between pt-1"></div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card-paper rounded-xl p-4 flex flex-col gap-3">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Card 2</span>
+                  <h3 class="font-serif text-lg text-ink">2. Counterfactual (I_cf)</h3>
+                </div>
+                <span id="card-badge-cf" class="pill-btn px-2 py-0.5 rounded font-mono text-xs font-semibold bg-crimsonBg text-crimsonInk border border-red-200">—</span>
+              </div>
+              <p id="card-sub-cf" class="text-xs text-muted">Minimal causal edit flipping ground truth</p>
+              <div class="relative aspect-square rounded-lg bg-paper border border-stoneborder overflow-hidden">
+                <img id="img-cf" alt="Counterfactual triad image" class="w-full h-full object-contain" />
+                <div id="roi-box-cf" class="hidden absolute border-2 border-dashed border-terracotta bg-terracotta/10 pointer-events-none"></div>
+              </div>
+              <div id="card-foot-cf" class="font-mono text-[11px] text-muted flex justify-between pt-1"></div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card-paper rounded-xl p-4 flex flex-col gap-3">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Card 3</span>
+                  <h3 class="font-serif text-lg text-ink">3. Style Twin (I_inv)</h3>
+                </div>
+                <span id="card-badge-inv" class="pill-btn px-2 py-0.5 rounded font-mono text-xs font-semibold bg-emeraldBg text-emeraldInk border border-emerald-200">—</span>
+              </div>
+              <p id="card-sub-inv" class="text-xs text-muted">Okabe-Ito colorblind + serif invariance twin</p>
+              <div class="relative aspect-square rounded-lg bg-paper border border-stoneborder overflow-hidden">
+                <img id="img-inv" alt="Style invariant triad image" class="w-full h-full object-contain" />
+              </div>
+              <div id="card-foot-inv" class="font-mono text-[11px] text-muted flex justify-between pt-1"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Per-Triad Stateless Evaluation Matrix -->
+        <div class="card-paper rounded-xl p-5 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h3 class="font-serif text-lg text-ink">Stateless Single-Image Model Dissection</h3>
+              <p class="text-xs text-muted">Each model receives I, I_cf, and I_inv in completely separate zero-history API calls.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="live-provider" class="px-2.5 py-1.5 rounded-lg bg-rail border border-stoneborder font-mono text-xs text-ink">
+                <option value="none">Offline Baselines Only</option>
+                <option value="google-genai">Live Gemini (google-genai)</option>
+                <option value="openrouter">Live OpenRouter Vision</option>
+              </select>
+              <input id="live-model-id" type="text" value="gemini-3.5-flash-lite" placeholder="Model ID" class="hidden w-44 px-2.5 py-1.5 rounded-lg bg-white border border-stoneborder font-mono text-xs" />
+              <input id="live-api-key" type="password" placeholder="Optional API Key" class="hidden w-40 px-2.5 py-1.5 rounded-lg bg-white border border-stoneborder font-mono text-xs" />
+              <button id="btn-eval-triad" type="button" class="pill-btn px-3.5 py-1.5 rounded-lg bg-ink text-white text-xs font-medium hover:opacity-90">
+                Evaluate Triad
+              </button>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="border-b border-stoneborder font-mono text-[11px] uppercase text-muted">
+                  <th class="py-2.5 pr-4">Evaluator</th>
+                  <th class="py-2.5 px-3">Anchor (I)</th>
+                  <th class="py-2.5 px-3">Counterfactual (I_cf)</th>
+                  <th class="py-2.5 px-3">Style Twin (I_inv)</th>
+                  <th class="py-2.5 px-3">Outcome Classification</th>
+                </tr>
+              </thead>
+              <tbody id="triad-eval-tbody" class="divide-y divide-stoneborder/70"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 02: DIAGNOSTIC ARENA -->
+      <section id="tab-arena" class="tab-pane space-y-6">
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-1">Fixed Held-Out Benchmark · eval_suite_v1 · 72 Triads / 216 Images</p>
+          <h1 class="font-serif text-3xl text-ink font-normal">Model Diagnostic Arena</h1>
+          <p class="text-sm text-muted mt-1">
+            Exposes where single-image accuracy masks constant prediction collapse or palette brittleness using chance-corrected Pair and Triad Accuracy.
+          </p>
+        </div>
+
+        <div class="card-paper rounded-xl p-5 overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-stoneborder font-mono text-[11px] uppercase text-muted">
+                <th class="py-2.5 pr-4">Model / Baseline</th>
+                <th class="py-2.5 px-3">Single-Img Acc</th>
+                <th class="py-2.5 px-3">Pair Acc (I &amp; I_cf)</th>
+                <th class="py-2.5 px-3">Triad Acc (All 3)</th>
+                <th class="py-2.5 px-3">Sticky Rate</th>
+                <th class="py-2.5 px-3">Kappa (Anchor)</th>
+                <th class="py-2.5 px-3">Status Flag</th>
+              </tr>
+            </thead>
+            <tbody id="arena-summary-tbody" class="divide-y divide-stoneborder/70"></tbody>
+          </table>
+        </div>
+
+        <div id="arena-buckets-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+      </section>
+
+      <!-- TAB 03: FAILURE CURVES & DIAGNOSTIC PROBER -->
+      <section id="tab-curves" class="tab-pane space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-1">Meaningful Variation &amp; Monotonic Complexity Validation</p>
+            <h1 class="font-serif text-3xl text-ink font-normal">Failure Curves &amp; Diagnostic Prober</h1>
+            <p class="text-sm text-muted mt-1">
+              Verifies accuracy degradation across complexity tiers L1–L4 and mints disjoint unseen batches focused on weak regions.
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="curves-model-select" class="px-3 py-1.5 rounded-lg bg-white border border-stoneborder font-mono text-xs text-ink"></select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-7 card-paper rounded-xl p-5 space-y-3">
+            <h3 class="font-serif text-lg text-ink">Difficulty (L1 → L4) vs. Accuracy Curve</h3>
+            <p class="text-xs text-muted">Held-out eval_suite_v1 stratified performance across difficulty depth.</p>
+            <div id="curves-svg-wrap" class="w-full pt-2"></div>
+          </div>
+
+          <div class="lg:col-span-5 card-paper rounded-xl p-5 space-y-3">
+            <h3 class="font-serif text-lg text-ink">Domain Breakdown</h3>
+            <p class="text-xs text-muted">Pair Accuracy vs. Triad Accuracy per visual family.</p>
+            <div id="family-breakdown-wrap" class="space-y-3 pt-1"></div>
+          </div>
+        </div>
+
+        <!-- Separate Diagnostic Failure Prober -->
+        <div class="card-paper rounded-xl p-5 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h3 class="font-serif text-lg text-ink">Targeted Diagnostic Failure Prober (Unseen Seeds)</h3>
+              <p class="text-xs text-muted">Inspects weakest held-out cells and synthesizes fresh disjoint triads for targeted training/audit—never mixed into headline held-out scores.</p>
+            </div>
+            <button id="btn-run-prober" type="button" class="pill-btn px-4 py-2 rounded-lg bg-terracotta hover:bg-terracottaDark text-white text-xs font-medium">
+              Mint 4 Diagnostic Triads
+            </button>
+          </div>
+          <div id="prober-results" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- TAB 04: BLIND HUMAN AUDIT -->
+      <section id="tab-audit" class="tab-pane space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-1">Independent Accuracy Validation · validation/human_audit_100.csv</p>
+            <h1 class="font-serif text-3xl text-ink font-normal">Blind Human Audit Console</h1>
+            <p class="text-sm text-muted mt-1">
+              Ground truth stays strictly hidden until all 3 answers are submitted, preventing self-confirmation bias.
+            </p>
+          </div>
+          <div id="audit-progress-pill" class="pill-btn px-3 py-1.5 rounded-full card-paper font-mono text-xs text-ink">
+            0 / 100 Audited
+          </div>
+        </div>
+
+        <div id="audit-summary-cards" class="grid grid-cols-2 sm:grid-cols-4 gap-4"></div>
+
+        <div class="card-paper rounded-xl p-5 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <span id="audit-item-meta" class="font-mono text-xs text-muted">Loading next blind triad…</span>
+            <span class="pill-btn font-mono text-[11px] px-2.5 py-0.5 rounded bg-rail border border-stoneborder text-ink">
+              Ground Truth Hidden
+            </span>
+          </div>
+          <p id="audit-question" class="text-sm sm:text-base font-medium text-ink p-3.5 rounded-lg bg-paper border border-stoneborder/80"></p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="audit-images-grid"></div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 pt-2 items-end">
+            <div>
+              <label class="block font-mono text-[11px] text-muted mb-1">Human Anchor Answer</label>
+              <input id="audit-in-anchor" type="text" placeholder="true / false / int" class="w-full px-3 py-2 rounded-lg bg-paper border border-stoneborder font-mono text-xs" />
+            </div>
+            <div>
+              <label class="block font-mono text-[11px] text-muted mb-1">Human Counterfactual</label>
+              <input id="audit-in-cf" type="text" placeholder="true / false / int" class="w-full px-3 py-2 rounded-lg bg-paper border border-stoneborder font-mono text-xs" />
+            </div>
+            <div>
+              <label class="block font-mono text-[11px] text-muted mb-1">Human Style Twin</label>
+              <input id="audit-in-inv" type="text" placeholder="true / false / int" class="w-full px-3 py-2 rounded-lg bg-paper border border-stoneborder font-mono text-xs" />
+            </div>
+            <div class="flex items-center gap-3">
+              <label class="inline-flex items-center gap-1.5 text-xs text-muted cursor-pointer">
+                <input id="audit-defect" type="checkbox" class="accent-terracotta" />
+                <span>Render Defect</span>
+              </label>
+              <button id="btn-audit-submit" type="button" class="pill-btn px-4 py-2 rounded-lg bg-terracotta hover:bg-terracottaDark text-white text-xs font-medium">
+                Submit &amp; Reveal
+              </button>
+            </div>
+          </div>
+
+          <div id="audit-feedback" class="hidden p-3.5 rounded-lg border text-xs font-mono"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

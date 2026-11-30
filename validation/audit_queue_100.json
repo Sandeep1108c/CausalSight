@@ -1,0 +1,702 @@
+[
+  {
+    "index": "0",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n000"
+  },
+  {
+    "index": "1",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n001"
+  },
+  {
+    "index": "2",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n002"
+  },
+  {
+    "index": "3",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n003"
+  },
+  {
+    "index": "4",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n004"
+  },
+  {
+    "index": "5",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n005"
+  },
+  {
+    "index": "6",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n006"
+  },
+  {
+    "index": "7",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n007"
+  },
+  {
+    "index": "8",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n008"
+  },
+  {
+    "index": "9",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n009"
+  },
+  {
+    "index": "10",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n010"
+  },
+  {
+    "index": "11",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n011"
+  },
+  {
+    "index": "12",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n012"
+  },
+  {
+    "index": "13",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n013"
+  },
+  {
+    "index": "14",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n014"
+  },
+  {
+    "index": "15",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n015"
+  },
+  {
+    "index": "16",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n016"
+  },
+  {
+    "index": "17",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n017"
+  },
+  {
+    "index": "18",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n018"
+  },
+  {
+    "index": "19",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n019"
+  },
+  {
+    "index": "20",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n020"
+  },
+  {
+    "index": "21",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n021"
+  },
+  {
+    "index": "22",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n022"
+  },
+  {
+    "index": "23",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n023"
+  },
+  {
+    "index": "24",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n024"
+  },
+  {
+    "index": "25",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n025"
+  },
+  {
+    "index": "26",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n026"
+  },
+  {
+    "index": "27",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n027"
+  },
+  {
+    "index": "28",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n028"
+  },
+  {
+    "index": "29",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n029"
+  },
+  {
+    "index": "30",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n030"
+  },
+  {
+    "index": "31",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n031"
+  },
+  {
+    "index": "32",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n032"
+  },
+  {
+    "index": "33",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n033"
+  },
+  {
+    "index": "34",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n034"
+  },
+  {
+    "index": "35",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n035"
+  },
+  {
+    "index": "36",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n036"
+  },
+  {
+    "index": "37",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n037"
+  },
+  {
+    "index": "38",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n038"
+  },
+  {
+    "index": "39",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n039"
+  },
+  {
+    "index": "40",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n040"
+  },
+  {
+    "index": "41",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n041"
+  },
+  {
+    "index": "42",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n042"
+  },
+  {
+    "index": "43",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n043"
+  },
+  {
+    "index": "44",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n044"
+  },
+  {
+    "index": "45",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n045"
+  },
+  {
+    "index": "46",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n046"
+  },
+  {
+    "index": "47",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n047"
+  },
+  {
+    "index": "48",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n048"
+  },
+  {
+    "index": "49",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n049"
+  },
+  {
+    "index": "50",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n050"
+  },
+  {
+    "index": "51",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n051"
+  },
+  {
+    "index": "52",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n052"
+  },
+  {
+    "index": "53",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n053"
+  },
+  {
+    "index": "54",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n054"
+  },
+  {
+    "index": "55",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n055"
+  },
+  {
+    "index": "56",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n056"
+  },
+  {
+    "index": "57",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n057"
+  },
+  {
+    "index": "58",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n058"
+  },
+  {
+    "index": "59",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n059"
+  },
+  {
+    "index": "60",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n060"
+  },
+  {
+    "index": "61",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n061"
+  },
+  {
+    "index": "62",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n062"
+  },
+  {
+    "index": "63",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n063"
+  },
+  {
+    "index": "64",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n064"
+  },
+  {
+    "index": "65",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n065"
+  },
+  {
+    "index": "66",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n066"
+  },
+  {
+    "index": "67",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n067"
+  },
+  {
+    "index": "68",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n068"
+  },
+  {
+    "index": "69",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n069"
+  },
+  {
+    "index": "70",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n070"
+  },
+  {
+    "index": "71",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n071"
+  },
+  {
+    "index": "72",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n072"
+  },
+  {
+    "index": "73",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n073"
+  },
+  {
+    "index": "74",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n074"
+  },
+  {
+    "index": "75",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n075"
+  },
+  {
+    "index": "76",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n076"
+  },
+  {
+    "index": "77",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n077"
+  },
+  {
+    "index": "78",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n078"
+  },
+  {
+    "index": "79",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n079"
+  },
+  {
+    "index": "80",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n080"
+  },
+  {
+    "index": "81",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n081"
+  },
+  {
+    "index": "82",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n082"
+  },
+  {
+    "index": "83",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n083"
+  },
+  {
+    "index": "84",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n084"
+  },
+  {
+    "index": "85",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n085"
+  },
+  {
+    "index": "86",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n086"
+  },
+  {
+    "index": "87",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n087"
+  },
+  {
+    "index": "88",
+    "family": "geometry",
+    "difficulty": "L2",
+    "clutter": "low",
+    "seed": "audit100-geometry-L2-low-n088"
+  },
+  {
+    "index": "89",
+    "family": "charts",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-charts-L2-high-n089"
+  },
+  {
+    "index": "90",
+    "family": "schematics",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-schematics-L3-low-n090"
+  },
+  {
+    "index": "91",
+    "family": "geometry",
+    "difficulty": "L3",
+    "clutter": "high",
+    "seed": "audit100-geometry-L3-high-n091"
+  },
+  {
+    "index": "92",
+    "family": "charts",
+    "difficulty": "L3",
+    "clutter": "low",
+    "seed": "audit100-charts-L3-low-n092"
+  },
+  {
+    "index": "93",
+    "family": "schematics",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-schematics-L4-high-n093"
+  },
+  {
+    "index": "94",
+    "family": "geometry",
+    "difficulty": "L4",
+    "clutter": "low",
+    "seed": "audit100-geometry-L4-low-n094"
+  },
+  {
+    "index": "95",
+    "family": "charts",
+    "difficulty": "L4",
+    "clutter": "high",
+    "seed": "audit100-charts-L4-high-n095"
+  },
+  {
+    "index": "96",
+    "family": "schematics",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-schematics-L1-low-n096"
+  },
+  {
+    "index": "97",
+    "family": "geometry",
+    "difficulty": "L1",
+    "clutter": "high",
+    "seed": "audit100-geometry-L1-high-n097"
+  },
+  {
+    "index": "98",
+    "family": "charts",
+    "difficulty": "L1",
+    "clutter": "low",
+    "seed": "audit100-charts-L1-low-n098"
+  },
+  {
+    "index": "99",
+    "family": "schematics",
+    "difficulty": "L2",
+    "clutter": "high",
+    "seed": "audit100-schematics-L2-high-n099"
+  }
+]

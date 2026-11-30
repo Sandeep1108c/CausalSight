@@ -1,0 +1,540 @@
+{
+  "suite_id": "eval_suite_v1",
+  "models": [
+    {
+      "model_id": "gemini-3.5-flash-lite",
+      "provider": "google-genai",
+      "suite_id": "eval_suite_v1 (24 triads)",
+      "evaluated_at": "2026-11-30T05:26:13.573520+00:00",
+      "total_triads": 24,
+      "total_images": 72,
+      "single_image_accuracy": 0.5833,
+      "anchor_accuracy": 0.5833,
+      "counterfactual_accuracy": 0.5833,
+      "style_twin_accuracy": 0.5833,
+      "pair_accuracy": 0.375,
+      "triad_accuracy": 0.375,
+      "sticky_same_prediction_rate": 0.3333,
+      "invariance_consistency_rate": 0.8333,
+      "cohens_kappa_anchor": 0.4702,
+      "constant_collapse_flag": false,
+      "outcome_counts": {
+        "TRIAD_PASS": 9,
+        "VISUAL_INSENSITIVITY": 5,
+        "STYLE_FRAGILITY": 0,
+        "ASYMMETRIC_FLIP": 5,
+        "CORE_PERCEPTION_FAIL": 5
+      },
+      "by_family": {
+        "charts": {
+          "count": 8.0,
+          "single_image_accuracy": 0.7917,
+          "anchor_accuracy": 0.75,
+          "counterfactual_accuracy": 0.75,
+          "style_twin_accuracy": 0.875,
+          "pair_accuracy": 0.625,
+          "triad_accuracy": 0.625,
+          "sticky_same_prediction_rate": 0.125,
+          "invariance_consistency_rate": 0.875
+        },
+        "geometry": {
+          "count": 8.0,
+          "single_image_accuracy": 0.5417,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.625,
+          "style_twin_accuracy": 0.5,
+          "pair_accuracy": 0.375,
+          "triad_accuracy": 0.375,
+          "sticky_same_prediction_rate": 0.25,
+          "invariance_consistency_rate": 1.0
+        },
+        "schematics": {
+          "count": 8.0,
+          "single_image_accuracy": 0.4167,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.375,
+          "style_twin_accuracy": 0.375,
+          "pair_accuracy": 0.125,
+          "triad_accuracy": 0.125,
+          "sticky_same_prediction_rate": 0.625,
+          "invariance_consistency_rate": 0.625
+        }
+      },
+      "by_difficulty": {
+        "L1": {
+          "count": 6.0,
+          "single_image_accuracy": 0.8889,
+          "anchor_accuracy": 0.8333,
+          "counterfactual_accuracy": 0.8333,
+          "style_twin_accuracy": 1.0,
+          "pair_accuracy": 0.6667,
+          "triad_accuracy": 0.6667,
+          "sticky_same_prediction_rate": 0.3333,
+          "invariance_consistency_rate": 0.8333
+        },
+        "L2": {
+          "count": 6.0,
+          "single_image_accuracy": 0.5556,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.8333,
+          "style_twin_accuracy": 0.3333,
+          "pair_accuracy": 0.3333,
+          "triad_accuracy": 0.3333,
+          "sticky_same_prediction_rate": 0.5,
+          "invariance_consistency_rate": 0.8333
+        },
+        "L3": {
+          "count": 6.0,
+          "single_image_accuracy": 0.3889,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.3333,
+          "style_twin_accuracy": 0.3333,
+          "pair_accuracy": 0.1667,
+          "triad_accuracy": 0.1667,
+          "sticky_same_prediction_rate": 0.3333,
+          "invariance_consistency_rate": 0.8333
+        },
+        "L4": {
+          "count": 6.0,
+          "single_image_accuracy": 0.5,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.3333,
+          "style_twin_accuracy": 0.6667,
+          "pair_accuracy": 0.3333,
+          "triad_accuracy": 0.3333,
+          "sticky_same_prediction_rate": 0.1667,
+          "invariance_consistency_rate": 0.8333
+        }
+      },
+      "records": []
+    },
+    {
+      "model_id": "gemini-3.1-flash-lite",
+      "provider": "google-genai",
+      "suite_id": "eval_suite_v1 (24 triads)",
+      "evaluated_at": "2026-11-30T05:32:52.902264+00:00",
+      "total_triads": 24,
+      "total_images": 72,
+      "single_image_accuracy": 0.7917,
+      "anchor_accuracy": 0.8333,
+      "counterfactual_accuracy": 0.75,
+      "style_twin_accuracy": 0.7917,
+      "pair_accuracy": 0.625,
+      "triad_accuracy": 0.4583,
+      "sticky_same_prediction_rate": 0.3333,
+      "invariance_consistency_rate": 0.7083,
+      "cohens_kappa_anchor": 0.7871,
+      "constant_collapse_flag": false,
+      "outcome_counts": {
+        "TRIAD_PASS": 11,
+        "VISUAL_INSENSITIVITY": 5,
+        "STYLE_FRAGILITY": 4,
+        "ASYMMETRIC_FLIP": 3,
+        "CORE_PERCEPTION_FAIL": 1
+      },
+      "by_family": {
+        "charts": {
+          "count": 8.0,
+          "single_image_accuracy": 0.875,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 0.875,
+          "style_twin_accuracy": 0.75,
+          "pair_accuracy": 0.875,
+          "triad_accuracy": 0.625,
+          "sticky_same_prediction_rate": 0.125,
+          "invariance_consistency_rate": 0.75
+        },
+        "geometry": {
+          "count": 8.0,
+          "single_image_accuracy": 0.7083,
+          "anchor_accuracy": 0.625,
+          "counterfactual_accuracy": 0.75,
+          "style_twin_accuracy": 0.75,
+          "pair_accuracy": 0.5,
+          "triad_accuracy": 0.375,
+          "sticky_same_prediction_rate": 0.375,
+          "invariance_consistency_rate": 0.625
+        },
+        "schematics": {
+          "count": 8.0,
+          "single_image_accuracy": 0.7917,
+          "anchor_accuracy": 0.875,
+          "counterfactual_accuracy": 0.625,
+          "style_twin_accuracy": 0.875,
+          "pair_accuracy": 0.5,
+          "triad_accuracy": 0.375,
+          "sticky_same_prediction_rate": 0.5,
+          "invariance_consistency_rate": 0.75
+        }
+      },
+      "by_difficulty": {
+        "L1": {
+          "count": 6.0,
+          "single_image_accuracy": 0.9444,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.8333,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.8333,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.8333
+        },
+        "L2": {
+          "count": 6.0,
+          "single_image_accuracy": 0.7222,
+          "anchor_accuracy": 0.8333,
+          "counterfactual_accuracy": 0.8333,
+          "style_twin_accuracy": 0.5,
+          "pair_accuracy": 0.6667,
+          "triad_accuracy": 0.3333,
+          "sticky_same_prediction_rate": 0.3333,
+          "invariance_consistency_rate": 0.6667
+        },
+        "L3": {
+          "count": 6.0,
+          "single_image_accuracy": 0.7778,
+          "anchor_accuracy": 0.8333,
+          "counterfactual_accuracy": 0.6667,
+          "style_twin_accuracy": 0.8333,
+          "pair_accuracy": 0.6667,
+          "triad_accuracy": 0.5,
+          "sticky_same_prediction_rate": 0.1667,
+          "invariance_consistency_rate": 0.6667
+        },
+        "L4": {
+          "count": 6.0,
+          "single_image_accuracy": 0.7222,
+          "anchor_accuracy": 0.6667,
+          "counterfactual_accuracy": 0.5,
+          "style_twin_accuracy": 1.0,
+          "pair_accuracy": 0.1667,
+          "triad_accuracy": 0.1667,
+          "sticky_same_prediction_rate": 0.8333,
+          "invariance_consistency_rate": 0.6667
+        }
+      },
+      "records": []
+    },
+    {
+      "model_id": "coarse-patch-vlm-sim",
+      "provider": "offline-pixel-sim",
+      "suite_id": "eval_suite_v1 (72 triads)",
+      "evaluated_at": "2026-11-30T05:32:55.445604+00:00",
+      "total_triads": 72,
+      "total_images": 216,
+      "single_image_accuracy": 0.7222,
+      "anchor_accuracy": 0.6667,
+      "counterfactual_accuracy": 0.8194,
+      "style_twin_accuracy": 0.6806,
+      "pair_accuracy": 0.4861,
+      "triad_accuracy": 0.4861,
+      "sticky_same_prediction_rate": 0.5139,
+      "invariance_consistency_rate": 0.9861,
+      "cohens_kappa_anchor": 0.5928,
+      "constant_collapse_flag": false,
+      "outcome_counts": {
+        "TRIAD_PASS": 35,
+        "VISUAL_INSENSITIVITY": 13,
+        "STYLE_FRAGILITY": 0,
+        "ASYMMETRIC_FLIP": 24,
+        "CORE_PERCEPTION_FAIL": 0
+      },
+      "by_family": {
+        "charts": {
+          "count": 24.0,
+          "single_image_accuracy": 1.0,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 1.0,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 1.0,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 1.0
+        },
+        "geometry": {
+          "count": 24.0,
+          "single_image_accuracy": 0.6944,
+          "anchor_accuracy": 0.5833,
+          "counterfactual_accuracy": 0.875,
+          "style_twin_accuracy": 0.625,
+          "pair_accuracy": 0.4583,
+          "triad_accuracy": 0.4583,
+          "sticky_same_prediction_rate": 0.5417,
+          "invariance_consistency_rate": 0.9583
+        },
+        "schematics": {
+          "count": 24.0,
+          "single_image_accuracy": 0.4722,
+          "anchor_accuracy": 0.4167,
+          "counterfactual_accuracy": 0.5833,
+          "style_twin_accuracy": 0.4167,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        }
+      },
+      "by_difficulty": {
+        "L1": {
+          "count": 18.0,
+          "single_image_accuracy": 0.7778,
+          "anchor_accuracy": 0.7778,
+          "counterfactual_accuracy": 0.7778,
+          "style_twin_accuracy": 0.7778,
+          "pair_accuracy": 0.5556,
+          "triad_accuracy": 0.5556,
+          "sticky_same_prediction_rate": 0.4444,
+          "invariance_consistency_rate": 1.0
+        },
+        "L2": {
+          "count": 18.0,
+          "single_image_accuracy": 0.7778,
+          "anchor_accuracy": 0.8333,
+          "counterfactual_accuracy": 0.6667,
+          "style_twin_accuracy": 0.8333,
+          "pair_accuracy": 0.5,
+          "triad_accuracy": 0.5,
+          "sticky_same_prediction_rate": 0.5,
+          "invariance_consistency_rate": 1.0
+        },
+        "L3": {
+          "count": 18.0,
+          "single_image_accuracy": 0.6296,
+          "anchor_accuracy": 0.4444,
+          "counterfactual_accuracy": 0.9444,
+          "style_twin_accuracy": 0.5,
+          "pair_accuracy": 0.3889,
+          "triad_accuracy": 0.3889,
+          "sticky_same_prediction_rate": 0.6111,
+          "invariance_consistency_rate": 0.9444
+        },
+        "L4": {
+          "count": 18.0,
+          "single_image_accuracy": 0.7037,
+          "anchor_accuracy": 0.6111,
+          "counterfactual_accuracy": 0.8889,
+          "style_twin_accuracy": 0.6111,
+          "pair_accuracy": 0.5,
+          "triad_accuracy": 0.5,
+          "sticky_same_prediction_rate": 0.5,
+          "invariance_consistency_rate": 1.0
+        }
+      },
+      "records": []
+    },
+    {
+      "model_id": "palette-brittle-vlm-sim",
+      "provider": "offline-pixel-sim",
+      "suite_id": "eval_suite_v1 (72 triads)",
+      "evaluated_at": "2026-11-30T05:32:59.319811+00:00",
+      "total_triads": 72,
+      "total_images": 216,
+      "single_image_accuracy": 0.7685,
+      "anchor_accuracy": 1.0,
+      "counterfactual_accuracy": 1.0,
+      "style_twin_accuracy": 0.3056,
+      "pair_accuracy": 1.0,
+      "triad_accuracy": 0.3056,
+      "sticky_same_prediction_rate": 0.0,
+      "invariance_consistency_rate": 0.3056,
+      "cohens_kappa_anchor": 1.0,
+      "constant_collapse_flag": false,
+      "outcome_counts": {
+        "TRIAD_PASS": 22,
+        "VISUAL_INSENSITIVITY": 0,
+        "STYLE_FRAGILITY": 50,
+        "ASYMMETRIC_FLIP": 0,
+        "CORE_PERCEPTION_FAIL": 0
+      },
+      "by_family": {
+        "charts": {
+          "count": 24.0,
+          "single_image_accuracy": 0.7361,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.2083,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.2083,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.2083
+        },
+        "geometry": {
+          "count": 24.0,
+          "single_image_accuracy": 0.7639,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.2917,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.2917,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.2917
+        },
+        "schematics": {
+          "count": 24.0,
+          "single_image_accuracy": 0.8056,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.4167,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.4167,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.4167
+        }
+      },
+      "by_difficulty": {
+        "L1": {
+          "count": 18.0,
+          "single_image_accuracy": 0.7778,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.3333,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.3333,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.3333
+        },
+        "L2": {
+          "count": 18.0,
+          "single_image_accuracy": 0.8333,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.5,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.5,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.5
+        },
+        "L3": {
+          "count": 18.0,
+          "single_image_accuracy": 0.7222,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.1667,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.1667,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.1667
+        },
+        "L4": {
+          "count": 18.0,
+          "single_image_accuracy": 0.7407,
+          "anchor_accuracy": 1.0,
+          "counterfactual_accuracy": 1.0,
+          "style_twin_accuracy": 0.2222,
+          "pair_accuracy": 1.0,
+          "triad_accuracy": 0.2222,
+          "sticky_same_prediction_rate": 0.0,
+          "invariance_consistency_rate": 0.2222
+        }
+      },
+      "records": []
+    },
+    {
+      "model_id": "constant-prior-baseline",
+      "provider": "offline-baseline",
+      "suite_id": "eval_suite_v1 (72 triads)",
+      "evaluated_at": "2026-11-30T05:32:59.334228+00:00",
+      "total_triads": 72,
+      "total_images": 216,
+      "single_image_accuracy": 0.4398,
+      "anchor_accuracy": 0.4306,
+      "counterfactual_accuracy": 0.4583,
+      "style_twin_accuracy": 0.4306,
+      "pair_accuracy": 0.0,
+      "triad_accuracy": 0.0,
+      "sticky_same_prediction_rate": 1.0,
+      "invariance_consistency_rate": 1.0,
+      "cohens_kappa_anchor": 0.2743,
+      "constant_collapse_flag": true,
+      "outcome_counts": {
+        "TRIAD_PASS": 0,
+        "VISUAL_INSENSITIVITY": 31,
+        "STYLE_FRAGILITY": 0,
+        "ASYMMETRIC_FLIP": 33,
+        "CORE_PERCEPTION_FAIL": 8
+      },
+      "by_family": {
+        "charts": {
+          "count": 24.0,
+          "single_image_accuracy": 0.4444,
+          "anchor_accuracy": 0.4583,
+          "counterfactual_accuracy": 0.4167,
+          "style_twin_accuracy": 0.4583,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        },
+        "geometry": {
+          "count": 24.0,
+          "single_image_accuracy": 0.3472,
+          "anchor_accuracy": 0.25,
+          "counterfactual_accuracy": 0.5417,
+          "style_twin_accuracy": 0.25,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        },
+        "schematics": {
+          "count": 24.0,
+          "single_image_accuracy": 0.5278,
+          "anchor_accuracy": 0.5833,
+          "counterfactual_accuracy": 0.4167,
+          "style_twin_accuracy": 0.5833,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        }
+      },
+      "by_difficulty": {
+        "L1": {
+          "count": 18.0,
+          "single_image_accuracy": 0.5185,
+          "anchor_accuracy": 0.5556,
+          "counterfactual_accuracy": 0.4444,
+          "style_twin_accuracy": 0.5556,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        },
+        "L2": {
+          "count": 18.0,
+          "single_image_accuracy": 0.3704,
+          "anchor_accuracy": 0.1667,
+          "counterfactual_accuracy": 0.7778,
+          "style_twin_accuracy": 0.1667,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        },
+        "L3": {
+          "count": 18.0,
+          "single_image_accuracy": 0.4259,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.2778,
+          "style_twin_accuracy": 0.5,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        },
+        "L4": {
+          "count": 18.0,
+          "single_image_accuracy": 0.4444,
+          "anchor_accuracy": 0.5,
+          "counterfactual_accuracy": 0.3333,
+          "style_twin_accuracy": 0.5,
+          "pair_accuracy": 0.0,
+          "triad_accuracy": 0.0,
+          "sticky_same_prediction_rate": 1.0,
+          "invariance_consistency_rate": 1.0
+        }
+      },
+      "records": []
+    }
+  ]
+}
