@@ -189,7 +189,7 @@ def build_deck() -> None:
     cards = [
         ("72 / 72 (100%)", "Held-Out Triads Verified", "216 PNGs passed all 4 gates"),
         ("130.9 ms", "Median Triad Latency", "Zero LLM keys needed to mint"),
-        ("6 / 6 Caught", "Broken-Render Mutations", "8/8 pytest suite passing"),
+        ("6 / 6 + 95%", "Mutations & Blind Audit", "6/6 killed · 20-triad human audit (0% defects)"),
     ]
     for idx, (big, lbl, sub) in enumerate(cards):
         cx = 40 + idx * 298
@@ -378,7 +378,7 @@ def build_deck() -> None:
     # --- SLIDE 9: Estimated Implementation Cost ---
     _draw_header_footer(c, 9, "Estimated Implementation Cost & Operational Footprint")
     costs = [
-        ("$0.00 Task Minting Cost", "Task generation, Dual-Solver checks, SVG Parse-Back, and PNG Pixel BFS execute 100% locally in ~162 ms/triad without any paid LLM or diffusion GPU calls."),
+        ("$0.00 Task Minting Cost", "Task generation, Dual-Solver checks, SVG Parse-Back, and PNG Pixel BFS execute 100% locally in 130.9 ms median/triad without any paid LLM or diffusion GPU calls."),
         ("Lightweight CPU Container", "Pure Python + PyMuPDF + NumPy/NetworkX Dockerfile (python:3.12-slim + fonts-dejavu-core) runs with zero GPU requirements on free/entry cloud tiers."),
         ("Disciplined Eval API Budget", "Stratified 72-triad (216-image) held-out evaluation runs statelessly with bounded concurrency, paired with a separate targeted Diagnostic Prober."),
     ]
@@ -427,6 +427,11 @@ def build_deck() -> None:
     else:
         note = "Includes verified pytest logs, 6/6 mutation checks, sample JSONL, and Docker setup."
     _wrap_text(c, note, 50, 145, 475, size=10, leading=14, color=C_TERRA)
+    _wrap_text(
+        c,
+        "Blind Human Audit (validation/human_audit_100.csv): 20 triads (60 images) — 95.0% full-triad agreement, 0.0% render defects.",
+        50, 98, 475, size=9.5, leading=13, color=C_EMERALD
+    )
 
     # Right: live arena / curves screenshot
     ui_arena = REPO_ROOT / "data" / "ui_audit" / "arena_desktop.png"

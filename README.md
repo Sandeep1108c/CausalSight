@@ -18,6 +18,8 @@ Generated **72 / 72** stratified held-out triads (`216` PNGs) with **`100%` 4-la
 | `palette-brittle-vlm-sim` | Offline 512×512 RGB Sim (72 triads) | `76.9%` | `100.0%` | `30.6%` | `0.0%` | `1.000` |
 | `constant-prior-baseline` | Offline Modal Prior (72 triads) | `44.0%` | `0.0%` | `0.0%` | `100.0%` | `0.274` |
 
+**Blind Human Audit (`validation/human_audit_100.csv`):** 20 stratified triads (60 blind-audited images across all 3 families and `L1–L4`) achieved **95.0% full-triad agreement** (19/20; single mismatch was a human input-type slip on `n017`) and **0.0% render defect rate** (0/20).
+
 See [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) for detailed design decisions, prior-art positioning, and findings, plus [validation/mutation_test_report.md](validation/mutation_test_report.md), [validation/failure_cases_and_manual_fixes.md](validation/failure_cases_and_manual_fixes.md), and [validation/pytest_verification_log.txt](validation/pytest_verification_log.txt).
 
 ---
